@@ -1,2 +1,2 @@
 # chemical-management
-this is a file with my chemical management projects
+this is a folder with my chemical management projects
